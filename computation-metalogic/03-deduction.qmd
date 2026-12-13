@@ -205,7 +205,6 @@ This rule (Reductio Ad Absurdum) establishes a negation by showing that an assum
 * **Fitch Mechanism:** To prove $\neg P$, one assumes $P$ in a subproof. If one derives a contradiction ($\bot$), the subproof is closed, and $\neg P$ is asserted.
 * **Sequent Mechanism (RAA):** If $\Gamma, \phi \Rightarrow \psi \land \neg \psi$ (a contradiction), one infers $\Gamma \Rightarrow \neg \phi$.
 
-<script src="/js/syntax-sandbox.js"></script>
 <syntax-sandbox title="Interactive Sandbox: Reductio Ad Absurdum" description="Experiment with constructing proofs by contradiction (RAA)." data-groups='[
   { "label": "Sentences", "buttons": ["P", "Q", "R", "S", "ϕ", "ψ", "χ"] },
   { "label": "Context", "buttons": ["Γ", "Δ"] },

@@ -85,7 +85,6 @@ We define the valuation function VI​ recursively. For any PL-interpretation I 
 * $P \lor Q$ is 1.
 * $P \to Q$ is 0.
 
-<script src="/js/syntax-sandbox.js"></script>
 <syntax-sandbox title="Interactive Sandbox: Propositional Valuation" description="Experiment with assigning truth values to complex propositions." data-groups='[
   { "label": "Propositions", "buttons": ["P", "Q", "R"] },
   { "label": "Connectives", "buttons": [{"val": "¬", "spaceAfter": false}, "∧", "∨", "→", "↔"] },

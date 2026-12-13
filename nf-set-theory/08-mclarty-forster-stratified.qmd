@@ -1,11 +1,5 @@
 ---
 title: "8. Stratified Semantics (McLarty & Forster)"
-format:
-  html:
-    include-in-header:
-
-      - text: |
-          <script src="/js/github-sync.js"></script>
 ---
 
 # The Crisis of Categorical Closedness in NF

@@ -1,10 +1,5 @@
 ---
 title: "8. SAT Heuristics and Synthesis"
-format:
-  html:
-    include-in-header:
-      - text: |
-          <script src="/js/github-sync.js"></script>
 ---
 
 ## Historical Materialist Hook

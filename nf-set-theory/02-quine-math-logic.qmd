@@ -1,11 +1,5 @@
 ---
 title: "2. Quine's Mathematical Logic and Stratification"
-format:
-  html:
-    include-in-header:
-
-      - text: |
-          <script src="/js/github-sync.js"></script>
 ---
 
 # Quine - New Foundations for Mathematical Logic (1937)

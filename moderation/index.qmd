@@ -35,7 +35,7 @@ If you are not an administrator, the backend edge relay will mathematically reje
     </div>
     <div class="d-flex gap-2">
       <button class="btn btn-outline-danger" onclick="executeAdminAction('admin_delete_submission')">Delete Submission</button>
-      <button class="btn btn-outline-warning" onclick="executeAdminAction('admin_edit_submission')">Hide Submission (WIP)</button>
+      <button class="btn btn-outline-warning" onclick="executeAdminAction('admin_edit_submission')">Hide Submission</button>
     </div>
     <div id="admin-result" class="mt-3"></div>
   </div>
@@ -43,34 +43,69 @@ If you are not an administrator, the backend edge relay will mathematically reje
 ```
 
 <script>
-document.addEventListener("DOMContentLoaded", function() {
-    const token = localStorage.getItem('tl_study_github_token');
+function syncAdminPanelVisibility() {
+    const token = window.tlStudySync ? window.tlStudySync.token : localStorage.getItem('tl_study_github_token');
+    const warning = document.getElementById('admin-auth-warning');
+    const panel = document.getElementById('admin-panel');
+    if (!warning || !panel) return;
+
     if (!token) {
-        document.getElementById('admin-auth-warning').style.display = 'block';
+        warning.style.display = 'block';
+        panel.style.display = 'none';
         return;
     }
-    
-    // We assume the user is authenticated. 
-    // True admin status is verified mathematically on the backend.
-    document.getElementById('admin-auth-warning').style.display = 'none';
-    document.getElementById('admin-panel').style.display = 'block';
-});
+
+    // True admin status is verified server-side on every request.
+    warning.style.display = 'none';
+    panel.style.display = 'block';
+}
+
+document.addEventListener("DOMContentLoaded", syncAdminPanelVisibility);
+window.addEventListener("tl-study-auth-changed", syncAdminPanelVisibility);
+
+function renderAdminMessage(container, label, detail, isError) {
+    container.textContent = '';
+    const statusSpan = document.createElement('span');
+    statusSpan.className = (isError ? 'text-danger' : 'text-success') + ' fw-bold';
+    statusSpan.textContent = label;
+    container.appendChild(statusSpan);
+
+    if (detail) {
+        container.appendChild(document.createElement('br'));
+        if (isError) {
+            const p = document.createElement('span');
+            p.textContent = detail;
+            container.appendChild(p);
+        } else {
+            const pre = document.createElement('pre');
+            pre.className = 'mt-2';
+            pre.textContent = detail;
+            container.appendChild(pre);
+        }
+    }
+}
 
 async function executeAdminAction(actionType) {
-    const topic = document.getElementById('mod-topic').value;
-    const cohort = document.getElementById('mod-cohort').value || 'default';
-    const problem = document.getElementById('mod-problem').value;
-    const username = document.getElementById('mod-username').value;
+    const topic = document.getElementById('mod-topic').value.trim();
+    const cohort = document.getElementById('mod-cohort').value.trim() || 'default';
+    const problem = document.getElementById('mod-problem').value.trim();
+    const username = document.getElementById('mod-username').value.trim();
     const resultDiv = document.getElementById('admin-result');
-    const token = localStorage.getItem('tl_study_github_token');
-    
-    if (!topic || !problem || !username) {
-        resultDiv.innerHTML = `<span class="text-danger">Topic, Problem ID, and Username are required.</span>`;
+    const token = window.tlStudySync ? window.tlStudySync.token : localStorage.getItem('tl_study_github_token');
+
+    if (!token) {
+        syncAdminPanelVisibility();
+        renderAdminMessage(resultDiv, 'Authentication required.', 'Please sign in with GitHub first.', true);
         return;
     }
-    
+
+    if (!topic || !problem || !username) {
+        renderAdminMessage(resultDiv, 'Validation error:', 'Topic, Problem ID, and Username are required.', true);
+        return;
+    }
+
     resultDiv.innerHTML = '<span class="text-muted">Executing...</span>';
-    
+
     try {
         let res;
         if (actionType === 'admin_delete_submission') {
@@ -90,21 +125,24 @@ async function executeAdminAction(actionType) {
                     cohortId: cohort,
                     problemId: problem,
                     targetUsername: username,
-                    solution_data: "[This submission was hidden by a moderator.]",
+                    solution_data: {
+                        solution: "[This submission was hidden by a moderator.]",
+                        hidden: true
+                    },
                     comments: []
                 })
             });
         }
-        
+
         const data = await res.json();
-        
+
         if (res.ok) {
-            resultDiv.innerHTML = `<span class="text-success fw-bold">Success!</span> <br> <pre class="mt-2">${JSON.stringify(data, null, 2)}</pre>`;
+            renderAdminMessage(resultDiv, 'Success!', JSON.stringify(data, null, 2), false);
         } else {
-            resultDiv.innerHTML = `<span class="text-danger fw-bold">Action Failed (${res.status}):</span> <br> ${data.error || JSON.stringify(data)}`;
+            renderAdminMessage(resultDiv, `Action Failed (${res.status}):`, data.error || JSON.stringify(data), true);
         }
     } catch (e) {
-        resultDiv.innerHTML = `<span class="text-danger fw-bold">Error:</span> ${e.message}`;
+        renderAdminMessage(resultDiv, 'Error:', e.message, true);
     }
 }
 </script>

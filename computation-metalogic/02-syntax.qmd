@@ -115,7 +115,6 @@ This recursive structure enables metalogicians to prove theorems about *all* for
 2. $\neg Cube(a)$ is a WFF.
 3. $\exists x \neg Cube(x)$ is a WFF.
 
-<script src="/js/syntax-sandbox.js"></script>
 <syntax-sandbox title="Interactive Sandbox: WFF Construction" description="Practice building Well-Formed Formulas using the recursive rules of syntax." data-groups='[
   { "label": "Data Types", "buttons": ["WFF", "Predicate", "Term", "Variable", "Name"] },
   { "label": "Base Constructors", "buttons": ["Atomic", "Constant"] },

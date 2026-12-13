@@ -78,7 +78,6 @@ isValidSyntactic premises conclusion =
   existsDerivation rules premises conclusion
 ```
 
-<script src="/js/syntax-sandbox.js"></script>
 <syntax-sandbox title="Interactive Sandbox: Type Signatures" description="Experiment with constructing Haskell type signatures for logical concepts." data-groups='[
   { "label": "Concepts", "buttons": ["Premises", "Conclusion", "Validity"] },
   { "label": "Types", "buttons": ["Set", "Formula", "Bool"] },

@@ -1,11 +1,5 @@
 ---
 title: "1. Topology and Transclusion"
-format:
-  html:
-    include-in-header:
-
-      - text: |
-          <script src="/js/github-sync.js"></script>
 ---
 
 # The Epistemology of the Web

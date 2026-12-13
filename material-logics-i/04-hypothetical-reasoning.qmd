@@ -1,11 +1,5 @@
 ---
 title: "4. Hypothetical Reasoning and Deduction Architecture"
-format:
-  html:
-    include-in-header:
-      - text: |
-          <script src="/js/github-sync.js"></script>
-          <script src="/js/syntax-sandbox.js"></script>
 ---
 
 ## Historical Materialist Hook

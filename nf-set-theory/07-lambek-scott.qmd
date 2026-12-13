@@ -1,11 +1,5 @@
 ---
 title: "7. Higher-Order Logic (Lambek & Scott), Barr, and Wells"
-format:
-  html:
-    include-in-header:
-
-      - text: |
-          <script src="/js/github-sync.js"></script>
 ---
 
 # Categorical Semantics for Logic and Computation

@@ -1,11 +1,5 @@
 ---
 title: "6. Relational Logic and Identity Proofs"
-format:
-  html:
-    include-in-header:
-      - text: |
-          <script src="/js/github-sync.js"></script>
-          <script src="/js/syntax-sandbox.js"></script>
 ---
 
 ## Historical Materialist Hook

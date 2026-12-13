@@ -1,11 +1,5 @@
 ---
 title: "4. The Axiom of Choice Crisis"
-format:
-  html:
-    include-in-header:
-
-      - text: |
-          <script src="/js/github-sync.js"></script>
 ---
 
 # Specker, Orey, and Jensen: Stress-Testing the Monistic Universe

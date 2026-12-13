@@ -1,11 +1,12 @@
 {
   "documents": {
     "nf-set-theory/01-topology-transclusion.qmd": {
-      "document_hash": "5455c9f1a49444c598cba81db0f0c426",
+      "document_hash": "15ad06a01e9e3e5079c720fe8e0ce83c",
       "historical_hashes": [
         "aa700a79e6d689b5ab187dec6b9da5b9",
         "2afb0e861d34794b2c45e55e904179a1",
-        "59f5866bb177aae845cde46a2149bb14"
+        "59f5866bb177aae845cde46a2149bb14",
+        "5455c9f1a49444c598cba81db0f0c426"
       ],
       "problems": {
         "topology-1-1": {
@@ -19,7 +20,7 @@
       }
     },
     "nf-set-theory/02-quine-math-logic.qmd": {
-      "document_hash": "3b9301829332ebd81b35868b65eeafa4",
+      "document_hash": "acdec0cfe7c2915a966323ade38980b7",
       "historical_hashes": [
         "4dd5db77325dcc451dc1c38c817327da",
         "283c82d477e2e7c3020baaccaba55599",
@@ -29,7 +30,8 @@
         "91ea0f1fda11cea9d771482525ee3d3f",
         "415398a9eba206403368539b44b87bc0",
         "ab307391da69a0aafbf7ac4a7fc9c6ab",
-        "98cd14b2cbd73abe8d00253643ad4f42"
+        "98cd14b2cbd73abe8d00253643ad4f42",
+        "3b9301829332ebd81b35868b65eeafa4"
       ],
       "problems": {
         "quine-2-1": {
@@ -43,7 +45,7 @@
       }
     },
     "nf-set-theory/03-hailperin-axioms.qmd": {
-      "document_hash": "597462e1552e6dd43bad19f8c9ad5ba3",
+      "document_hash": "c51552850183833e756850144423610a",
       "historical_hashes": [
         "5c7522d63e886f269ca5b532e2465dce",
         "1b91ade0d19208fb6f6769455b94c700",
@@ -52,7 +54,8 @@
         "bcea5c9ffcd9f85e6f776b831d4e4ccb",
         "e7bca654a75350cf3db13f2e7f5076aa",
         "861b35a6cc40adf2a4ade68ee766046f",
-        "414ef4f827d6467d584df510efd5f9ea"
+        "414ef4f827d6467d584df510efd5f9ea",
+        "597462e1552e6dd43bad19f8c9ad5ba3"
       ],
       "problems": {
         "hailperin-3-1": {
@@ -66,14 +69,15 @@
       }
     },
     "nf-set-theory/04-specker-orey-jensen.qmd": {
-      "document_hash": "9cd5a8244b240f2ae6436d7df72035b6",
+      "document_hash": "06a17d83e87e6df0c00d076941308cc8",
       "historical_hashes": [
         "5f3e4638ab25c384f2f97cf02af6313d",
         "0bf1b9f386ac7509de20ddf15de384d0",
         "236e58512e48c6bd3ef37d02ea17fb43",
         "a3c1b3fe8e0a1771a046c0d7d70731ec",
         "ae790cbe43587254c683682d51afcabf",
-        "8e86c08fc648f858e40a66ea58955b3d"
+        "8e86c08fc648f858e40a66ea58955b3d",
+        "9cd5a8244b240f2ae6436d7df72035b6"
       ],
       "problems": {
         "jensen-4-1": {
@@ -87,13 +91,14 @@
       }
     },
     "nf-set-theory/05-forster-holmes.qmd": {
-      "document_hash": "fd541128f814f1aa60ab3c37ac825f8d",
+      "document_hash": "ff0e6d586a7a943b31cc61e822007ba4",
       "historical_hashes": [
         "d6071e3f4884bf35fd46cc3bd2f8ad9a",
         "57fdb0170663b8da0308b5d8d42026ba",
         "341de387bc7948c2c97f1992e84d9f44",
         "9b80ad96fbe7ab1501dd06fba3d4c257",
-        "18dffbeb26d030cc47db66c46053f8ca"
+        "18dffbeb26d030cc47db66c46053f8ca",
+        "fd541128f814f1aa60ab3c37ac825f8d"
       ],
       "problems": {
         "holmes-5-1": {
@@ -103,7 +108,7 @@
       }
     },
     "nf-set-theory/06-mac-lane-lawvere.qmd": {
-      "document_hash": "ae19e05da6830678aad523f0a5201b95",
+      "document_hash": "6ef69ac84c4de74079d4f7c1703058c3",
       "historical_hashes": [
         "775d29c8ce7a890fc506df78612655b3",
         "91208e84e9fbfd08b2d57046cab115bc",
@@ -111,7 +116,8 @@
         "dcf42958fea52b830238c7cf5e50f280",
         "a1640d6abf9abf7c9092d0ebb0dc0d34",
         "2cd93d32e948380c9d11b40d01452a7b",
-        "1a9eaf01ae77dc8c074c8e424994bb8c"
+        "1a9eaf01ae77dc8c074c8e424994bb8c",
+        "ae19e05da6830678aad523f0a5201b95"
       ],
       "problems": {
         "maclane-6-1": {
@@ -125,12 +131,13 @@
       }
     },
     "nf-set-theory/07-lambek-scott.qmd": {
-      "document_hash": "2b753a89dff47ce20e709f942b53512f",
+      "document_hash": "f74def8fe4d6605c613c008f3eb71d5d",
       "historical_hashes": [
         "cc856f11b416e8d83cc86297b2ed6ddf",
         "179f73e889b59c4f6885f05a1285f9f9",
         "c0f38a0cd49561a706bdeeb233384ec9",
-        "d63c8844f5c944cad28d9599436d4c2c"
+        "d63c8844f5c944cad28d9599436d4c2c",
+        "2b753a89dff47ce20e709f942b53512f"
       ],
       "problems": {
         "lambek-7-1": {
@@ -144,13 +151,14 @@
       }
     },
     "nf-set-theory/08-mclarty-forster-stratified.qmd": {
-      "document_hash": "7916564f7f6b896e08463eef3b628843",
+      "document_hash": "df3167edd0b7ae4100cd3212685e3d93",
       "historical_hashes": [
         "02635df11df2d4225376fa8e23ef523c",
         "3439abc410660193256f3bacb12ca813",
         "6788bbe7b73d6c07ae14c6b6dae13472",
         "0027ca3851350d13bd5c2e58807fb5fb",
-        "0d590180ec409e488f6d7b98af546dbe"
+        "0d590180ec409e488f6d7b98af546dbe",
+        "7916564f7f6b896e08463eef3b628843"
       ],
       "problems": {
         "mclarty-8-1": {
@@ -173,39 +181,116 @@
       "problems": {}
     },
     "computation-metalogic/01-conceptual-foundations.qmd": {
-      "document_hash": "20fcb9c61a42194f41964c002ff2227a",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "60979e4341af5a9088dc3c768a212231",
+      "historical_hashes": [
+        "20fcb9c61a42194f41964c002ff2227a"
+      ],
+      "problems": {
+        "01-conceptual-foundations-prob1": {
+          "title": "Problem 1: Domain Definition",
+          "hash": "dd31bd243816849567f9976ee87f73e5"
+        },
+        "01-conceptual-foundations-prob2": {
+          "title": "Problem 2: Use and Mention",
+          "hash": "ec900834d2d556398720b9894c70f295"
+        }
+      }
     },
     "computation-metalogic/02-syntax.qmd": {
-      "document_hash": "c74df98830d4da30841bced514291da5",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "17cf279cf8c786369ea320ae84bb8d11",
+      "historical_hashes": [
+        "c74df98830d4da30841bced514291da5"
+      ],
+      "problems": {
+        "02-syntax-prob1": {
+          "title": "Problem 1: Grammatical Architecture",
+          "hash": "f772517ec530fac97118687a7320b6ae"
+        },
+        "02-syntax-prob2": {
+          "title": "Problem 2: WFF Construction",
+          "hash": "3e2ff156564c2290b2d3165d394af167"
+        }
+      }
     },
     "computation-metalogic/03-deduction.qmd": {
-      "document_hash": "e4bb5aadbb94f3fba789c6979f9e720d",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "6a55ff52dc499dd105ca39ded6ec667a",
+      "historical_hashes": [
+        "e4bb5aadbb94f3fba789c6979f9e720d"
+      ],
+      "problems": {
+        "03-deduction-prob1": {
+          "title": "Problem 1: Rules of Inference",
+          "hash": "5ba020448c3f07df32f6e863ed5be2f6"
+        },
+        "03-deduction-prob2": {
+          "title": "Problem 2: Proof Strategy",
+          "hash": "eabcc6300a07079bed5497bea3861e28"
+        }
+      }
     },
     "computation-metalogic/04-semantics.qmd": {
-      "document_hash": "7d7dd83cec754db094c7744de52299b7",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "46493fcee4dd8f6d2b4d3949cc782480",
+      "historical_hashes": [
+        "7d7dd83cec754db094c7744de52299b7"
+      ],
+      "problems": {
+        "04-semantics-prob1": {
+          "title": "Problem 1: Model Theory",
+          "hash": "f691a11d571b48bcfb825b62643d918e"
+        },
+        "04-semantics-prob2": {
+          "title": "Problem 2: Soundness and Completeness",
+          "hash": "0d7f4d6dc59c9670c094b6b79aecaf0b"
+        }
+      }
     },
     "computation-metalogic/05-translation.qmd": {
-      "document_hash": "2fc5282cb34ffc549051abdba14d8fc4",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "bfac10f67c6fd9f44383a635fe4c6a0c",
+      "historical_hashes": [
+        "2fc5282cb34ffc549051abdba14d8fc4"
+      ],
+      "problems": {
+        "05-translation-prob1": {
+          "title": "Problem 1: Expressive Power",
+          "hash": "0161c68d801c09bf2c668f60cf1c0625"
+        },
+        "05-translation-prob2": {
+          "title": "Problem 2: Definite Descriptions",
+          "hash": "873beabc80b5c71a6fb0d779ee9e7bb5"
+        }
+      }
     },
     "computation-metalogic/06-metalogic.qmd": {
-      "document_hash": "6b7c57346ce0c17277a1c52f5e4aa159",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "e66cdca4661303bdd51827e7813df0fc",
+      "historical_hashes": [
+        "6b7c57346ce0c17277a1c52f5e4aa159"
+      ],
+      "problems": {
+        "06-metalogic-prob1": {
+          "title": "Problem 1: Soundness & Completeness",
+          "hash": "559337b88549cfb9abf44065dd7019cd"
+        },
+        "06-metalogic-prob2": {
+          "title": "Problem 2: The Limits of Logic",
+          "hash": "70e53f3f0cd7e58e18a71bfac061bf21"
+        }
+      }
     },
     "computation-metalogic/07-conclusion.qmd": {
-      "document_hash": "1d8359ff16bc6671b5f32e97c5aa98ea",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "99e25e42cb74c5a1b086cd5411b8e0a0",
+      "historical_hashes": [
+        "1d8359ff16bc6671b5f32e97c5aa98ea"
+      ],
+      "problems": {
+        "07-conclusion-prob1": {
+          "title": "Problem 1: The Manifesto",
+          "hash": "e04e9ddc71a096553e54c7dfd0fa4dd7"
+        },
+        "07-conclusion-prob2": {
+          "title": "Problem 2: Final Reflection",
+          "hash": "e237051a13665a69286d5826c770fe3a"
+        }
+      }
     },
     "computation-metalogic/index.qmd": {
       "document_hash": "c35413ae33492797b3638a0ddf0b0240",
@@ -216,44 +301,100 @@
       "problems": {}
     },
     "material-logics-i/01-syntax-material-basis.qmd": {
-      "document_hash": "f60a71503a7746d3bcfcde656c05819e",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "7ab8a4332dbe7245cf23b540a71e3695",
+      "historical_hashes": [
+        "f60a71503a7746d3bcfcde656c05819e"
+      ],
+      "problems": {
+        "matlog-1-1": {
+          "title": "Exercise 1.1",
+          "hash": "2e474f1d72185b2adfd679ae242949a7"
+        }
+      }
     },
     "material-logics-i/02-official-notation-semantics.qmd": {
-      "document_hash": "550de04fd42c5cb852e2439d3dbc2052",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "2ec7a35ade2ec71646656a5923f4696c",
+      "historical_hashes": [
+        "550de04fd42c5cb852e2439d3dbc2052"
+      ],
+      "problems": {
+        "matlog-1-2": {
+          "title": "Exercise 2.1",
+          "hash": "7f8ce27ffc5402c109cf370aefeaf3fa"
+        }
+      }
     },
     "material-logics-i/03-proof-theory-direct.qmd": {
-      "document_hash": "9bfb3a965ba226e9199ac4a5159b64a5",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "5904a5b7c0bf43983ac251d7d4dd05be",
+      "historical_hashes": [
+        "9bfb3a965ba226e9199ac4a5159b64a5"
+      ],
+      "problems": {
+        "matlog-1-3": {
+          "title": "Exercise 3.1",
+          "hash": "4c5eb58b1094d4f3b6045e7699f3270f"
+        }
+      }
     },
     "material-logics-i/04-hypothetical-reasoning.qmd": {
-      "document_hash": "fac4947f9225e6f396ae09fc50844118",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "defafdbe3197fa1a6bdbc420c763239e",
+      "historical_hashes": [
+        "fac4947f9225e6f396ae09fc50844118"
+      ],
+      "problems": {
+        "matlog-1-4": {
+          "title": "Exercise 4.1",
+          "hash": "1518f7502f1719b85fe1f0510b01301f"
+        }
+      }
     },
     "material-logics-i/05-indirect-derivations.qmd": {
-      "document_hash": "b3b20b501a3608ba4585fa116e0bb177",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "eabc1276f5c39cc8d8a09506d4f474af",
+      "historical_hashes": [
+        "b3b20b501a3608ba4585fa116e0bb177"
+      ],
+      "problems": {
+        "matlog-1-5": {
+          "title": "Exercise 5.1",
+          "hash": "3dab475c989307b90d36bdddee0c1d2a"
+        }
+      }
     },
     "material-logics-i/06-normal-forms-machine.qmd": {
-      "document_hash": "f18069402578248bc5eb3488f853403f",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "499ad21e3daf9b7ee9f3afda20e31d2e",
+      "historical_hashes": [
+        "f18069402578248bc5eb3488f853403f"
+      ],
+      "problems": {
+        "matlog-1-6": {
+          "title": "Exercise 6.1",
+          "hash": "a6a00196814580c1853602cc09bbc5a7"
+        }
+      }
     },
     "material-logics-i/07-dimacs-constraint-mapping.qmd": {
-      "document_hash": "6b02b32b6929be7bfe394554e8fef111",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "d422bdb2feaf9226c67b7ab54cd3ceb1",
+      "historical_hashes": [
+        "6b02b32b6929be7bfe394554e8fef111"
+      ],
+      "problems": {
+        "matlog-1-7": {
+          "title": "Exercise 7.1",
+          "hash": "3df759748339a8305fed99232ea869da"
+        }
+      }
     },
     "material-logics-i/08-sat-heuristics-synthesis.qmd": {
-      "document_hash": "738ffe3f5aed1539f47fccc0f798b480",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "e7e2ea62df92e201b2cee8dc2f6a531c",
+      "historical_hashes": [
+        "738ffe3f5aed1539f47fccc0f798b480"
+      ],
+      "problems": {
+        "matlog-1-8": {
+          "title": "Final Project: The SAT Solver Challenge",
+          "hash": "a9ede385170b13b4ec1f98c45a19c6ff"
+        }
+      }
     },
     "material-logics-i/index.qmd": {
       "document_hash": "79e8944c8589b72542f10872e4f2cd22",
@@ -264,44 +405,100 @@
       "problems": {}
     },
     "material-logics-ii/01-propositional-to-quantified.qmd": {
-      "document_hash": "5abd2fec2869511952684b3772b87e1e",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "77a3a99c17299feb0b8f3a5eaddee702",
+      "historical_hashes": [
+        "5abd2fec2869511952684b3772b87e1e"
+      ],
+      "problems": {
+        "matlog-2-1": {
+          "title": "Exercise 1.1",
+          "hash": "fa54bd72f905c61e0b2f3157c0de4fe1"
+        }
+      }
     },
     "material-logics-ii/02-definite-descriptions.qmd": {
-      "document_hash": "a6495069c7d61a94d81f3108bbe50457",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "c0ee5130d4f46a2afbafe93139d0487b",
+      "historical_hashes": [
+        "a6495069c7d61a94d81f3108bbe50457"
+      ],
+      "problems": {
+        "matlog-2-2": {
+          "title": "Exercise 2.1",
+          "hash": "ed6cdd527721dc87ba9de61b8200a874"
+        }
+      }
     },
     "material-logics-ii/03-tarskian-semantics.qmd": {
-      "document_hash": "e914811322612fe625af40a1c3f6e9a5",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "fcbae52095de527557085220e203caff",
+      "historical_hashes": [
+        "e914811322612fe625af40a1c3f6e9a5"
+      ],
+      "problems": {
+        "matlog-2-3": {
+          "title": "Exercise 3.1",
+          "hash": "516d38a624a9c09cd7c6dc90441088db"
+        }
+      }
     },
     "material-logics-ii/04-model-checking-counter.qmd": {
-      "document_hash": "f167f5b3c970abb29dbc2a40266fca5b",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "86041b346938b63bcd4aca2b1a70f3aa",
+      "historical_hashes": [
+        "f167f5b3c970abb29dbc2a40266fca5b"
+      ],
+      "problems": {
+        "matlog-2-4": {
+          "title": "Exercise 4.1",
+          "hash": "29080fe098a4e50b46c8b1c340feffea"
+        }
+      }
     },
     "material-logics-ii/05-natural-deduction-quantified.qmd": {
-      "document_hash": "412cebd0b8c8649e9b325e73c5f2c5c2",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "b0c33fdc073f0b4a1f6063454b03d2aa",
+      "historical_hashes": [
+        "412cebd0b8c8649e9b325e73c5f2c5c2"
+      ],
+      "problems": {
+        "matlog-2-5": {
+          "title": "Exercise 5.1",
+          "hash": "5d5f2f274df7e8eb068df659017cbe0d"
+        }
+      }
     },
     "material-logics-ii/06-relational-logic-identity.qmd": {
-      "document_hash": "053abbe20ae4772153d5273081c13412",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "7d5d1d38c101dad8e51141506fe737c3",
+      "historical_hashes": [
+        "053abbe20ae4772153d5273081c13412"
+      ],
+      "problems": {
+        "matlog-2-6": {
+          "title": "Exercise 6.1",
+          "hash": "e1de64a43ba23244df0c04be28a872ec"
+        }
+      }
     },
     "material-logics-ii/07-metatheory-transition-lean4.qmd": {
-      "document_hash": "796c8d49d5c92bc34e02db935b410d9e",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "f24f3dc72e0bedd99681fe5aca60bb5e",
+      "historical_hashes": [
+        "796c8d49d5c92bc34e02db935b410d9e"
+      ],
+      "problems": {
+        "matlog-2-7": {
+          "title": "Exercise 7.1",
+          "hash": "4df7f8b6b0cbaeaea6fa034e85e25a13"
+        }
+      }
     },
     "material-logics-ii/08-formalization-portfolio.qmd": {
-      "document_hash": "3556ce5a409f0ca26f3bcf996fa018df",
-      "historical_hashes": [],
-      "problems": {}
+      "document_hash": "5a443f921a6193c882b1793e2c3b8b54",
+      "historical_hashes": [
+        "3556ce5a409f0ca26f3bcf996fa018df"
+      ],
+      "problems": {
+        "matlog-2-8": {
+          "title": "Final Project: Formalization Portfolio",
+          "hash": "d8f441802bec97e4e60d6caf545c3d31"
+        }
+      }
     },
     "material-logics-ii/index.qmd": {
       "document_hash": "6d9ee90a18497d045ed3e94077b42ad2",
@@ -312,5 +509,5 @@
       "problems": {}
     }
   },
-  "generated_at": "2026-08-29T05:02:45.824Z"
+  "generated_at": "2026-12-13T00:44:56.474Z"
 }

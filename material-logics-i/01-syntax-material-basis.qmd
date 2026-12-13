@@ -1,11 +1,5 @@
 ---
 title: "1. Syntax and the Material Basis of Formalism"
-format:
-  html:
-    include-in-header:
-      - text: |
-          <script src="/js/github-sync.js"></script>
-          <script src="/js/syntax-sandbox.js"></script>
 ---
 
 ## Historical Materialist Hook
@@ -20,20 +14,11 @@ format:
 
 Experiment with the basic syntax of propositional logic before attempting the problem sets.
 
-<div class="mb-3">
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-syntax', ' P ')">P</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-syntax', ' Q ')">Q</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-syntax', ' R ')">R</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-syntax', ' /\\ ')">/\</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-syntax', ' \\/ ')">\/</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-syntax', ' -> ')">-></button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-syntax', ' ~ ')">~</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-syntax', ' ( ')">( </button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-syntax', ' ) ')"> )</button>
-  <button class="btn btn-outline-danger btn-sm" onclick="clearSandbox('sandbox-syntax')">Clear</button>
-  <button class="btn btn-outline-warning btn-sm" onclick="backspaceSandbox('sandbox-syntax')">Backspace</button>
-</div>
-<div id="sandbox-syntax" class="p-3 mb-4 bg-light border rounded" style="min-height: 50px; font-family: monospace;"></div>
+<syntax-sandbox title="Interactive Sandbox: Propositional Syntax" description="Experiment with the basic syntax of propositional logic before attempting the problem sets." data-groups='[
+  { "label": "Sentence Letters", "buttons": ["P", "Q", "R"] },
+  { "label": "Connectives", "buttons": [{"val": "~", "spaceAfter": false}, "/\\", "\\/", "->"] },
+  { "label": "Syntax", "buttons": [{"val": "(", "spaceAfter": false}, {"val": ")", "spaceBefore": false}] }
+]'></syntax-sandbox>
 
 :::{.guided-example}
 <div class="guided-example-title">

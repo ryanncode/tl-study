@@ -89,7 +89,6 @@ Which metalogical property has your engine just violated?
 </div>
 :::
 
-<script src="/js/syntax-sandbox.js"></script>
 <syntax-sandbox title="Interactive Sandbox: False Positives" description="Explore scenarios where a logical engine might violate soundness or completeness." data-groups='[
   { "label": "Variables", "buttons": ["x", "y", "z", "a", "b", "c"] },
   { "label": "Predicates", "buttons": [{"val": "F", "spaceAfter": false}, {"val": "G", "spaceAfter": false}, {"val": "R", "spaceAfter": false}] },

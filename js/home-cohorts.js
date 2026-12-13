@@ -1,3 +1,15 @@
+function parseCohortDate(dateStr, endOfDay = false) {
+    const match = typeof dateStr === 'string' && dateStr.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (match) {
+        const d = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+        if (endOfDay) d.setHours(23, 59, 59, 999);
+        return d;
+    }
+    const d = new Date(dateStr);
+    if (endOfDay && !isNaN(d.getTime())) d.setHours(23, 59, 59, 999);
+    return d;
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     // Only run on the homepage
     if (window.location.pathname !== '/' && window.location.pathname !== '/index.html') {
@@ -18,9 +30,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const activeContainer = document.getElementById('active-cohorts-container');
 
             config.active_topics.forEach(cohort => {
-                const startDate = new Date(cohort.start_date);
-                const endDate = new Date(cohort.end_date);
-                endDate.setHours(23, 59, 59, 999); // Include full end day
+                const startDate = parseCohortDate(cohort.start_date, false);
+                const endDate = parseCohortDate(cohort.end_date, true);
 
                 if (now >= startDate && now <= endDate) {
                     hasActiveCohorts = true;
@@ -32,12 +43,11 @@ document.addEventListener('DOMContentLoaded', () => {
                         if (statusContainer) {
                             const badge = document.createElement('span');
                             badge.className = 'cohort-badge';
-                            
-                            // Format dates nicely (e.g., Jul 1 - Aug 31)
+
                             const startStr = startDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
                             const endStr = endDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
                             badge.textContent = `Active Cohort: ${startStr} - ${endStr}`;
-                            
+
                             statusContainer.appendChild(badge);
                         }
                     }

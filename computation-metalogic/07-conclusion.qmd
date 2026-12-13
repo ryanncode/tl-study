@@ -33,7 +33,6 @@ Think about the philosophical stakes of choosing a logic system. If you choose s
 </div>
 :::
 
-<script src="/js/syntax-sandbox.js"></script>
 <syntax-sandbox title="Interactive Sandbox: Ontological Commitments" description="Draft formal structures that reflect specific ontological commitments." data-groups='[
   { "label": "Variables", "buttons": ["x", "y", "z", "a", "b", "c"] },
   { "label": "Predicates", "buttons": [{"val": "F", "spaceAfter": false}, {"val": "G", "spaceAfter": false}, {"val": "R", "spaceAfter": false}] },

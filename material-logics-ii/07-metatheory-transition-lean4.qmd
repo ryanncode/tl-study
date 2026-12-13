@@ -1,10 +1,5 @@
 ---
 title: "7. Metatheory and the Transition to Lean 4"
-format:
-  html:
-    include-in-header:
-      - text: |
-          <script src="/js/github-sync.js"></script>
 ---
 
 ## Historical Materialist Hook

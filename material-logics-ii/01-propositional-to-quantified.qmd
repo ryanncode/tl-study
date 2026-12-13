@@ -1,11 +1,5 @@
 ---
 title: "1. From Propositional Logic to Quantified Structures"
-format:
-  html:
-    include-in-header:
-      - text: |
-          <script src="/js/github-sync.js"></script>
-          <script src="/js/syntax-sandbox.js"></script>
 ---
 
 ## Historical Materialist Hook
@@ -20,21 +14,12 @@ format:
 
 Experiment with quantified syntax before attempting the problem sets. Note the difference between a constant `a` and a variable `x`.
 
-<div class="mb-3">
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-quant', ' ∀x ')">∀x</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-quant', ' ∃x ')">∃x</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-quant', ' ∀y ')">∀y</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-quant', ' ∃y ')">∃y</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-quant', ' Fx ')">Fx</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-quant', ' Rxy ')">Rxy</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-quant', ' a ')">a</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-quant', ' b ')">b</button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-quant', ' ( ')">( </button>
-  <button class="btn btn-outline-secondary btn-sm" onclick="appendToSandbox('sandbox-quant', ' ) ')"> )</button>
-  <button class="btn btn-outline-danger btn-sm" onclick="clearSandbox('sandbox-quant')">Clear</button>
-  <button class="btn btn-outline-warning btn-sm" onclick="backspaceSandbox('sandbox-quant')">Backspace</button>
-</div>
-<div id="sandbox-quant" class="p-3 mb-4 bg-light border rounded" style="min-height: 50px; font-family: monospace;"></div>
+<syntax-sandbox title="Interactive Sandbox: Quantified Syntax" description="Experiment with quantified syntax before attempting the problem sets. Note the difference between a constant 'a' and a variable 'x'." data-groups='[
+  { "label": "Quantifiers", "buttons": ["∀x", "∃x", "∀y", "∃y"] },
+  { "label": "Predicates", "buttons": ["Fx", "Rxy"] },
+  { "label": "Constants", "buttons": ["a", "b"] },
+  { "label": "Syntax", "buttons": [{"val": "(", "spaceAfter": false}, {"val": ")", "spaceBefore": false}] }
+]'></syntax-sandbox>
 
 :::{.guided-example}
 <div class="guided-example-title">

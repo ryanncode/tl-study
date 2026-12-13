@@ -1,10 +1,5 @@
 ---
 title: "7. The DIMACS Protocol and Constraint Mapping"
-format:
-  html:
-    include-in-header:
-      - text: |
-          <script src="/js/github-sync.js"></script>
 ---
 
 ## Historical Materialist Hook

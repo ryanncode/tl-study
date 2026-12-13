@@ -81,7 +81,6 @@ Mechanically, this means that negating a universal claim ("Not everything is F")
 
 These rules allow the "pushing in" or "pulling out" of negation signs to normalize formulas for proof strategies.
 
-<script src="/js/syntax-sandbox.js"></script>
 <syntax-sandbox title="Interactive Sandbox: Negation Normalization" description="Practice pushing in or pulling out negation signs to normalize formulas." data-groups='[
   { "label": "Variables", "buttons": ["x", "y", "z", "a", "b", "c"] },
   { "label": "Predicates", "buttons": [{"val": "F", "spaceAfter": false}, {"val": "G", "spaceAfter": false}, {"val": "R", "spaceAfter": false}] },

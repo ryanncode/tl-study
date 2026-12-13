@@ -12,7 +12,7 @@ Traditional learning platforms trap your work in centralized databases. We aband
 We call this architecture **Zero-Cost Constructivism**. There is no backend server harvesting your information. Instead, this is a purely static application that uses your browser to communicate directly with the GitHub API. Your work is structurally versioned and yours alone, ultimately designed to compile into a personal digital portfolio. 
 
 ### Absolute Privacy
-Your answers are encrypted locally on your machine before they are ever transmitted, meaning no one—not even us—can read your private notes without your permission. Additionally, our authentication system is mathematically restricted so it can only access the specific educational folder it creates, ensuring we never ask for sweeping permissions to your personal GitHub account.
+Your personal notes and solutions are transmitted directly over HTTPS to your own private GitHub repository—never to a central Thinghood database—and optional shared cohort submissions can be encrypted locally with AES-GCM before transmission when client-side cohort encryption is enabled. Additionally, our GitHub App authentication is scoped strictly to the single dedicated repository you select during installation, ensuring we never ask for sweeping permissions across your personal GitHub account.
 
 ---
 
